@@ -1,0 +1,6 @@
+CompileFlags:
+  Add:
+    - "-ID:/byteos/mkimg/src"
+    - "-ID:/byteos/mkimg/src/tables"
+    - "-IC:/msys64/ucrt64/include"
+
